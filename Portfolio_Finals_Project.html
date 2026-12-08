@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Rafael D. Alamil | ITE-1 Final Project</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="min-h-screen bg-[#111318] text-gray-100 antialiased">
+
+    <header class="fixed top-0 z-50 w-full border-b border-white/10 bg-[#111318]/90 backdrop-blur-xl">
+
+        <nav class="mx-auto flex w-full flex-col items-center justify-between gap-5 px-4 py-4 sm:px-6 lg:flex-row lg:gap-0 lg:px-8 xl:px-10">
+
+            <a href="#home" class="flex shrink-0 items-center gap-3">
+
+                <div class="relative flex h-10 w-10 items-center justify-center rounded-xl bg-violet-500/15 text-lg font-bold text-violet-400 transition-all duration-300 hover:text-violet-300 hover:shadow-lg hover:shadow-violet-500/40">
+                    JR
+                </div>
+
+                <div class="font-bold font-mono tracking-wide">
+                    <h2>JOHN RAFAEL</h2>
+
+                    <p class="text-xs tracking-widest text-gray-500">PERSONAL PORTFOLIO</p>
+                </div>
+
+            </a>
+
+            <div class="flex w-full flex-wrap items-center justify-center gap-x-20 gap-y-20 font-medium font-mono text-xs tracking-wide text-white sm:gap-x-20 sm:text-sm lg:ml-auto lg:w-auto lg:flex-nowrap lg:justify-center lg:gap-x-18">
+
+                <a href="#home" class="rounded-xl transition-all duration-300 hover:bg-violet-500/30 hover:text-violet-400 hover:drop-shadow-[0_0_8px_#A78BFA] hover:shadow-lg hover:shadow-violet-500/40">Home</a>
+                <a href="#video" class="rounded-xl transition-all duration-300 hover:bg-violet-500/30 hover:text-violet-400 hover:drop-shadow-[0_0_8px_#A78BFA] hover:shadow-lg hover:shadow-violet-500/40">Introduction</a>
+                <a href="#about" class="rounded-xl transition-all duration-300 hover:bg-violet-500/30 hover:text-violet-400 hover:drop-shadow-[0_0_8px_#A78BFA] hover:shadow-lg hover:shadow-violet-500/40">About</a>
+                <a href="#skills" class="rounded-xl transition-all duration-300 hover:bg-violet-500/30 hover:text-violet-400 hover:drop-shadow-[0_0_8px_#A78BFA] hover:shadow-lg hover:shadow-violet-500/40">Skills</a>
+                <a href="#projects" class="rounded-xl transition-all duration-300 hover:bg-violet-500/30 hover:text-violet-400 hover:drop-shadow-[0_0_8px_#A78BFA] hover:shadow-lg hover:shadow-violet-500/40">Projects</a>
+                <a href="#contact" class="rounded-xl transition-all duration-300 hover:bg-violet-500/30 hover:text-violet-400 hover:drop-shadow-[0_0_8px_#A78BFA] hover:shadow-lg hover:shadow-violet-500/40">Contact</a>
+
+            </div>
+
+            <a href="#contact" class="shrink-0 rounded-xl bg-violet-600/40 px-3 py-2.5 font-bold font-mono text-sm text-white transition-all duration-300 hover:bg-violet-500/30 hover:shadow-lg hover:shadow-violet-500/40 lg:ml-20">
+                Let's Talk
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        
+        <section id="home" class="scroll-mt-24 relative flex min-h-screen items-center overflow-hidden px-5 pb-16 pt-52 sm:px-8 sm:pt-44 lg:px-10 lg:pt-28">
+
+            <div class="relative mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 md:grid-cols-2 lg:gap-16">
+
+                <div class="relative z-20 min-w-0 space-y-6">
+
+                    <p class="font-mono text-xs uppercase tracking-[0.2em] text-violet-400 sm:text-sm sm:tracking-[0.3em]">Hello, Welcome to my portfolio</p>
+
+                    <h1 class="text-4xl font-bold font-mono leading-tight tracking-wide text-gray-100 sm:text-5xl lg:text-6xl">I'm John Rafael
+                        <span class="block tracking-widest font-mono text-violet-400">D. Alamil</span>
+                    </h1>
+
+                    <p class="max-w-xl font-mono text-sm font-medium leading-relaxed text-gray-300 sm:text-base lg:text-lg">
+                        Passionate about technology, programming,
+                        and building creative digital experiences.
+                        Always learning, improving, and turning
+                        ideas into reality.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4 pt-4">
+
+                        <a href="#projects" class="rounded-xl bg-violet-500 px-5 py-3 text-sm font-medium font-mono text-white transition-all duration-300 hover:scale-105 hover:bg-violet-600 hover:shadow-lg hover:shadow-violet-600/40 sm:px-7 sm:py-3.5 sm:text-base">
+                            View Projects
+                        </a>
+
+                        <a href="#contact" class="rounded-xl border border-violet-400/40 bg-violet-500/10 px-5 py-3 text-sm font-mono font-medium text-white transition-all duration-300 hover:scale-105 hover:bg-violet-500/30 hover:shadow-lg hover:shadow-violet-600/40 sm:px-7 sm:py-3.5 sm:text-base">
+                            Let's Talk
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="relative z-10 flex w-full min-w-0 items-center justify-center">
+
+                    <div class="group relative w-full max-w-xs sm:max-w-sm md:max-w-md">
+                        <div class="absolute inset-0 rotate-3 rounded-3xl bg-gradient-to-br from-violet-700 via-purple-500 to-indigo-600 transition-all duration-700 ease-out group-hover:rotate-6 group-hover:scale-105 group-hover:shadow-2xl group-hover:shadow-violet-600/40"></div>
+
+                        <img
+                            src="portfolio pic.jpg"
+                            alt="My Profile Picture"
+                            class="relative z-10 aspect-square w-full rounded-2xl border border-violet-400/30 object-cover shadow-xl transition-all duration-700 group-hover:-translate-y-1">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Introduction -->
+        
+        <section id="video" class="scroll-mt-24 relative min-h-screen bg-[#111318] px-6 py-26">
+
+            <div class="mx-auto max-w-7xl">
+
+                <div class="mb-12 text-center">
+
+                    <h2 class="text-4xl mb-6 font-bold font-mono tracking-widest text-gray-400 md:text-5xl hover:text-violet-400 transition-all duration-400">MY INTRODUCTION</h2>
+
+                    <p class="mx-auto mb-5 max-w-2xl font-mono tracking-wide font-bold leading-7 text-gray-400">
+                        A SHORT INTRODUCTION ABOUT MYSELF
+                        AND AN OVERVIEW OF MY WORK.
+                    </p>
+
+                    <div class="group relative rounded-2xl bg-violet-500/10 p-2 shadow-xl shadow-violet-500/10 transition-all duration-500 hover:shadow-violet-500/20">
+                        <video controls preload="metadata" class="aspect-video w-full rounded-xl bg-black object-cover">
+                            <source src="Introduction-Portfolio-vid-record.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About Me -->
+
+        <section id="about" class="scroll-mt-24 relative min-h-screen bg-[#111318] px-6 py-24">
+
+            <div class="flex flex-col items-center justify-center text-center">
+
+                <h1 class="font-mono text-6xl font-bold text-gray-400 tracking-wide transition-all duration-300 hover:text-violet-500/50">
+                    ABOUT ME
+                </h1>
+
+                <p class="font-mono text-2xl font-bold mt-4 text-gray-400">GET TO KNOW ME</p>
+
+            </div>
+
+            <div class="mx-auto mt-24 flex max-w-6xl flex-col items-center justify-center gap-16 md:flex-row md:gap-20">
+
+                <div class="flex w-full justify-center md:w-1/2">
+
+                    <div class="group relative w-full max-w-xs sm:max-w-sm md:max-w-md">
+
+                        <img
+                            src="portfolio pic.jpg"
+                            alt="My Profile Picture"
+                            class="relative aspect-square w-full rounded-2xl object-cover shadow-xl transition-all duration-500 group-hover:-translate-y-1"
+                            >
+
+                    </div>
+
+                </div>
+
+                <div class="flex w-full flex-col justify-center md:w-1/2">
+
+                    <h2 class="mb-6 font-mono text-3xl font-bold text-white">
+                        Hello, I'm <span class="text-violet-400">John Rafael.</span>
+                    </h2>
+
+                    <p class="font-mono leading-10 text-white">
+                        I am a Bachelor of Science in Computer Science (BSCS) student
+                        and an aspiring <span class="font-semibold text-violet-400 underline">Full-Stack Developer</span>
+                        passionate about technology, programming, and creating meaningful
+                        digital experiences. I enjoy building responsive websites and
+                        exploring how front-end and back-end technologies work together
+                        to develop functional applications.
+
+                        I continuously strengthen my skills in <span class="text-violet-400 font-semibold underline">HTML, CSS, JS, PYTHON
+                        and Database Management</span> My goal is to become a skilled
+                        Full-Stack Developer capable of transforming ideas into
+                        innovative, efficient, and user-friendly digital solutions.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+        <!-- My Skills -->
+        
+        <section id="skills" class="scroll-mt-24 relative min-h-screen bg-[#111318]">
+
+            <div class="flex flex-col items-center justify-center">
+
+                <h1 class=" text-6xl font-mono font-bold text-gray-400 hover:text-violet-500/50 transition-all duration-300">MY TECHNICAL SKILLS</h1>
+                <p class="font-mono font-bold text-gray-400 leading-7 mt-4">MY CURRENT SKILLS AS A SECOND YEAR BSCS STUDENT</p>
+
+            </div>
+
+            <div class="mx-auto mt-15 grid max-w-7xl grid-cols-1 gap-8 md:grid-cols-3">
+
+                <div class="rounded-2xl border border-violet-500/60 bg-violet-500/5 p-8 shadow-lg shadow-violet-500/10 text-center">
+
+                    <h3 class="text-2xl font-bold font-mono text-gray-400">Frontend Development</h3>
+
+                    <p class="mb-3 font-mono leading-7 text-gray-400">For responsive web interfaces.</p>
+
+                    <div class="flex flex-wrap gap-2 justify-center mt-10">
+                        <span class="rounded-lg bg-violet-500/10 px-2 py-1.5 font-mono text-violet-300">HTML-5</span>
+                        <span class="rounded-lg bg-violet-500/10 px-2 py-1.5 font-mono text-violet-300">JAVASCRIPT</span>
+                        <span class="rounded-lg bg-violet-500/10 px-2 py-1.5 font-mono text-violet-300">TAILWIND-CSS</span>
+                    </div>
+
+                </div>
+
+                <div class="rounded-2xl border border-violet-500/60 bg-violet-500/5 p-6.5 shadow-lg shadow-violet-500/10">
+
+                    <h3 class="text-2xl font-mono font-bold text-center text-gray-400">Backend and Database</h3>
+
+                    <p class="text-gray-400 text-center font-mono leading-7">Developing logic and managing data.</p>
+
+                    <div class="flex flex-wrap gap-3 justify-center p-11.5">
+                        <span class="rounded-lg bg-violet-500/10 px-2 py-1.5 font-mono text-violet-300">PYTHON</span>
+                        <span class="rounded-lg bg-violet-500/10 px-2 py-1.5 font-mon0 text-violet-300">SQL</span>
+                        <span class="rounded-lg bg-violet-500/10 px-2 py-1.5 font-mono text-violet-300">MS ACCESS</span>
+                    </div>
+
+                </div>
+
+                <div class="rounded-2xl border border-violet-500/60 bg-violet-500/5 p-6.5 shadow-lg shadow-violet-500/10 text-center">
+
+                    <h3 class="text-2xl font-bold text-gray-400">Design & Tools</h3>
+
+                    <p class="text-gray-400 leading-7 font-mono">Designing and creating better user experiences.</p>
+
+                    <div class="flex flex-wrap gap-3 justify-center mt-4">
+                        <span class="rounded-lg bg-violet-500/10 px-2 py-1.5 font-mono text-violet-300">FIGMA</span>
+                        <span class="rounded-lg bg-violet-500/10 px-2 py-1.5 font-mono text-violet-300">UI/UX DESIGN</span>
+                        <span class="rounded-lg bg-violet-500/10 px-2 py-1.5 font-mono text-violet-300">CANVA</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects -->
+        
+        <section id="projects" class="scroll-mt-24 relative min-h-screen bg-[#111318] px-6 py-24">
+
+            <div class="mx-auto max-w-7xl text-center">
+
+                <h1 class="font-mono text-5xl font-bold tracking-wide text-gray-400 transition-all duration-300 hover:text-violet-400 md:text-6xl">
+                    MY PROJECTS
+                </h1>
+
+            <p class="mt-5 font-mono font-bold tracking-wide leading-7 text-gray-400">
+                A COLLECTION OF MY WORK, PRACTICE, AND DEVELOPMENT PROJECTS.
+            </p>
+
+        </div>
+
+
+
+        <div class="mx-auto mt-20 grid max-w-7xl grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3">
+
+
+            <div class="group overflow-hidden rounded-2xl border border-violet-500/30 bg-violet-500/5 shadow-lg shadow-violet-500/5 transition-all duration-500 hover:-translate-y-3 hover:border-violet-400/70 hover:shadow-xl hover:shadow-violet-500/20">
+
+
+                <div class="overflow-hidden">
+
+                    <img
+                        src="portfolio-project-pic.png"
+                        alt="Personal Portfolio Website"
+                        class="aspect-video w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    >
+
+            </div>
+
+
+            <div class="p-7">
+
+                <span class="font-mono text-xs font-bold tracking-widest text-violet-400">PROJECT 01</span>
+
+                <h2 class="mt-3 font-mono text-2xl font-bold text-gray-200 transition-colors duration-300 group-hover:text-violet-400">Personal Portfolio</h2>
+
+                <p class="mt-4 font-mono text-sm leading-7 text-gray-400">A responsive personal portfolio website showcasing my background, technical skills, projects, and journey as a Computer Science student.</p>
+
+                <div class="mt-6 flex flex-wrap gap-2">
+
+                    <span class="rounded-lg bg-violet-500/10 px-3 py-1.5 font-mono text-xs text-violet-300">HTML</span>
+
+                    <span class="rounded-lg bg-violet-500/10 px-3 py-1.5 font-mono text-xs text-violet-300">TAILWIND CSS</span>
+
+                    <span class="rounded-lg bg-violet-500/10 px-3 py-1.5 font-mono text-xs text-violet-300">JAVASCRIPT</span>
+
+                </div>
+
+
+                <div class="mt-8 border-t border-white/10 pt-5">
+
+                    <a href="#" class="inline-flex items-center gap-2 font-mono text-sm font-bold text-violet-400 transition-all duration-300 hover:gap-4 hover:text-violet-300">
+                        View Project
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="group overflow-hidden rounded-2xl border border-violet-500/30 bg-violet-500/5 shadow-lg shadow-violet-500/5 transition-all duration-500 hover:-translate-y-3 hover:border-violet-400/70 hover:shadow-xl hover:shadow-violet-500/20">
+
+            <div class="overflow-hidden">
+
+                <img
+                    src="Calculator-project.png"
+                    alt="Calculator"
+                    class="aspect-video w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                >
+
+            </div>
+
+            <div class="p-7">
+
+                <span class="font-mono text-xs font-bold tracking-widest text-violet-400">PROJECT 02</span>
+
+                <h2 class="mt-3 font-mono text-2xl font-bold text-gray-200 transition-colors duration-300 group-hover:text-violet-400">Website Calculator</h2>
+
+                <p class="mt-4 font-mono text-sm leading-7 text-gray-400">A simple calculator application designed to perform basic arithmetic operations, allowing users to calculate with ease.</p>
+
+
+                <div class="mt-6 flex flex-wrap gap-2">
+
+                    <span class="rounded-lg bg-violet-500/10 px-3 py-1.5 font-mono text-xs text-violet-300">HTML</span>
+
+                    <span class="rounded-lg bg-violet-500/10 px-3 py-1.5 font-mono text-xs text-violet-300">TAILWIN-CSS</span>
+
+                    <span class="rounded-lg bg-violet-500/10 px-3 py-1.5 font-mono text-xs text-violet-300">JAVASCRIPT</span>
+
+                </div>
+
+                <div class="mt-8 border-t border-white/10 pt-5">
+
+                    <a href="#" class="inline-flex items-center gap-2 font-mono text-sm font-bold text-violet-400 transition-all duration-300 hover:gap-4 hover:text-violet-300">
+                        View Project
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="group overflow-hidden rounded-2xl border border-violet-500/30 bg-violet-500/5 shadow-lg shadow-violet-500/5 transition-all duration-500 hover:-translate-y-3 hover:border-violet-400/70 hover:shadow-xl hover:shadow-violet-500/20">
+
+            <div class="overflow-hidden">
+
+                <img
+                    src="Business card-project.png"
+                    alt="Business Card"
+                    class="aspect-video w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                >
+
+            </div>
+
+
+            <div class="p-7">
+
+                <span class="font-mono text-xs font-bold tracking-widest text-violet-400">PROJECT 03</span>
+
+                <h2 class="mt-3 font-mono text-2xl font-bold text-gray-200 transition-colors duration-300 group-hover:text-violet-400">Student Business Card</h2>
+
+                <p class="mt-4 font-mono text-sm leading-7 text-gray-400">A business card design project showcasing professional identity through a clean layout, organized contact information, and a modern visual presentation.</p>
+
+
+                <div class="mt-6 flex flex-wrap gap-2">
+
+                    <span class="rounded-lg bg-violet-500/10 px-3 py-1.5 font-mono text-xs text-violet-300">HTML</span>
+
+                    <span class="rounded-lg bg-violet-500/10 px-3 py-1.5 font-mono text-xs text-violet-300">JAVASCRIPT</span>
+
+                    <span class="rounded-lg bg-violet-500/10 px-3 py-1.5 font-mono text-xs text-violet-300">TAILWIND-CSS</span>
+
+                </div>
+
+
+                <div class="mt-8 border-t border-white/10 pt-5">
+
+                    <a href="#" class="inline-flex items-center gap-2 font-mono text-sm font-bold text-violet-400 transition-all duration-300 hover:gap-4 hover:text-violet-300">
+                        View Project
+                        <span>→</span>
+                    </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+    </section>
+
+    <!-- Contact Sections -->
+
+    <section id="contact" class="scroll-mt-24 relative min-h-screen bg-[#111318] px-6 py-24">
+
+        <div class="mx-auto max-w-7xl">
+
+            <div class="text-center">
+
+                <h1 class="font-mono text-5xl font-bold tracking-wide text-gray-400 transition-all duration-300 hover:text-violet-400 md:text-6xl">GET IN TOUCH</h1>
+
+                <p class="mx-auto mt-5 max-w-2xl font-mono font-bold leading-7 text-gray-400">HAVE A QUESTION OR WANT TO WORK TOGETHER? FEEL FREE TO CONTACT ME.</p>
+
+        </div>
+
+
+        <div class="mx-auto mt-20 grid max-w-6xl grid-cols-1 gap-12 md:grid-cols-2">
+
+
+            <div class="flex flex-col justify-center">
+
+                <h2 class="font-mono text-3xl font-bold text-gray-200">Let's <span class="text-violet-400">Connect.</span></h2>
+
+                <p class="mt-5 font-mono leading-8 text-gray-400">
+                    I'm always open to discussing new opportunities,
+                    creative projects, and collaborations.
+                    Let's build something meaningful together.
+                </p>
+
+
+                <div class="mt-10 flex items-center gap-5 rounded-xl border border-violet-500/30 bg-violet-500/5 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-violet-400/70 hover:shadow-lg hover:shadow-violet-500/10">
+
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-violet-500/15 text-2xl text-violet-400">
+                        ✉
+                    </div>
+
+                    <div>
+                        <h3 class="font-mono font-bold text-gray-200">EMAIL</h3>
+
+                        <a href="mailto:your-email@gmail.com" class="font-mono text-sm text-gray-400 transition-colors hover:text-violet-400">alamiljohnrafaeld@gmail.com</a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="mt-5 flex items-center gap-5 rounded-xl border border-violet-500/30 bg-violet-500/5 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-violet-400/70 hover:shadow-lg hover:shadow-violet-500/10">
+
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-violet-500/15 text-2xl text-violet-400">📍</div>
+
+                    <div>
+
+                        <h3 class="font-mono font-bold text-gray-200">LOCATION</h3>
+                        <p class="font-mono text-sm text-gray-400">Panitan, Capiz, Philippines</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="mt-10">
+
+                    <h3 class="font-mono font-bold tracking-widest text-gray-300">FOLLOW ME</h3>
+
+                    <div class="mt-5 flex gap-4">
+
+                        <a href="#" class="rounded-xl border border-violet-500/30 bg-violet-500/10 px-5 py-3 font-mono text-sm text-violet-300 transition-all duration-300 hover:-translate-y-1 hover:bg-violet-500/30 hover:text-white">GitHub</a>
+
+                        <a href="#" class="rounded-xl border border-violet-500/30 bg-violet-500/10 px-5 py-3 font-mono text-sm text-violet-300 transition-all duration-300 hover:-translate-y-1 hover:bg-violet-500/30 hover:text-white">Facebook</a>
+
+                        <a href="#" class="rounded-xl border border-violet-500/30 bg-violet-500/10 px-5 py-3 font-mono text-sm text-violet-300 transition-all duration-300 hover:-translate-y-1 hover:bg-violet-500/30 hover:text-white">LinkedIn</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="rounded-2xl border border-violet-500/40 bg-violet-500/5 p-8 shadow-xl shadow-violet-500/10">
+
+                <h2 class="mb-8 font-mono text-2xl font-bold text-gray-200">SEND ME A MESSAGE</h2>
+
+                <form action="#" method="POST" class="flex flex-col gap-6">
+
+                    <div>
+                        <label for="name" class="mb-2 block font-mono text-sm text-gray-300">Your Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                            class="w-full rounded-xl border border-violet-500/30 bg-[#111318] px-4 py-3 font-mono text-sm text-white outline-none transition-all duration-300 placeholder:text-gray-600 focus:border-violet-400 focus:ring-2 focus:ring-violet-500/20">
+                    </div>
+
+                    <div>
+                        <label for="email" class="mb-2 block font-mono text-sm text-gray-300">Your Email</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                            class="w-full rounded-xl border border-violet-500/30 bg-[#111318] px-4 py-3 font-mono text-sm text-white outline-none transition-all duration-300 placeholder:text-gray-600 focus:border-violet-400 focus:ring-2 focus:ring-violet-500/20">
+                    </div>
+
+                    <div>
+                        <label for="subject" class="mb-2 block font-mono text-sm text-gray-300">Subject</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Enter message subject"
+                            required
+                            class="w-full rounded-xl border border-violet-500/30 bg-[#111318] px-4 py-3 font-mono text-sm text-white outline-none transition-all duration-300 placeholder:text-gray-600 focus:border-violet-400 focus:ring-2 focus:ring-violet-500/20">
+                    </div>
+
+                    <div>
+                        <label for="message" class="mb-2 block font-mono text-sm text-gray-300">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required
+                            class="w-full resize-none rounded-xl border border-violet-500/30 bg-[#111318] px-4 py-3 font-mono text-sm text-white outline-none transition-all duration-300 placeholder:text-gray-600 focus:border-violet-400 focus:ring-2 focus:ring-violet-500/20"></textarea>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="rounded-xl bg-violet-600 px-6 py-3.5 font-mono font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-violet-500 hover:shadow-lg hover:shadow-violet-500/30">
+                        SEND MESSAGE →
+                    </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="border-t border-white/10 bg-[#111318] px-6 py-8">
+
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-center md:flex-row">
+
+        <p class="font-mono text-sm text-gray-500">© 2026 JOHN RAFAEL D. ALAMIL. ALL RIGHTS RESERVED.</p>
+
+        <a href="#home" class="font-mono text-sm text-violet-400 transition-colors hover:text-violet-300">BACK TO TOP ↑</a>
+
+    </div>
+
+    </footer>
+
+    </main>
+</body>
+</html>
